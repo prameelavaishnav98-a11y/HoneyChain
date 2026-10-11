@@ -1,0 +1,8 @@
+fastapi>=0.85.0,<0.100.0
+uvicorn[standard]>=0.18.0
+sqlalchemy>=1.4.0,<2.0.0
+pymysql>=1.0.2
+python-dotenv>=0.20.0
+pydantic>=1.9.0,<2.0.0
+passlib[bcrypt]>=1.7.4
+pyjwt>=2.4.0
