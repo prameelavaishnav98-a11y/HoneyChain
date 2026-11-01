@@ -9,7 +9,7 @@ export default function QRModal({ batch, onClose }) {
   // Use VITE_LAN_URL if set (required for phone QR scanning over Wi-Fi).
   // Falls back to window.location.origin for production/direct-IP access.
   const baseUrl = import.meta.env.VITE_LAN_URL?.replace(/\/$/, '') || window.location.origin;
-  const verifyUrl = `${baseUrl}${window.location.pathname}#/verify/${batch.batch_id}`;
+  const verifyUrl = `${baseUrl}/#/verify/${batch.batch_id}`;
 
   useEffect(() => {
     if (!canvasRef.current) return;
