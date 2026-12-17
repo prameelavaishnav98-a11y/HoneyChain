@@ -1,7 +1,6 @@
 # 🐝 HoneyChain
 
 > **Blockchain-Based Honey Traceability & Smart Beekeeping Management System**  
-> *A Practical Prototype for Smart India Hackathon (SIH)*
 
 ---
 
